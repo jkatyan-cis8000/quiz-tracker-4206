@@ -1,0 +1,41 @@
+[
+  {
+    "id": "q001",
+    "text": "What is the capital of France?",
+    "options": ["Berlin", "Madrid", "Paris", "Rome"],
+    "correct_answer": "Paris",
+    "category": "Geography",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q002",
+    "text": "Which planet is known as the Red Planet?",
+    "options": ["Earth", "Mars", "Jupiter", "Venus"],
+    "correct_answer": "Mars",
+    "category": "Science",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q003",
+    "text": "Who wrote 'Romeo and Juliet'?",
+    "options": ["Charles Dickens", "William Shakespeare", "Mark Twain", "Jane Austen"],
+    "correct_answer": "William Shakespeare",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q004",
+    "text": "What is the chemical symbol for gold?",
+    "options": ["Au", "Ag", "Fe", "Pb"],
+    "correct_answer": "Au",
+    "category": "Science",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q005",
+    "text": "In which year did World War II end?",
+    "correct_answer": "1945",
+    "category": "History",
+    "difficulty": "hard"
+  }
+]
